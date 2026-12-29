@@ -1,0 +1,42 @@
+﻿@using MVC_Project.Models
+@model Customer
+
+@{
+    ViewData["Title"] = "Edit Customer";
+}
+
+<h1>Edit Customer</h1>
+
+<hr />
+
+<form asp-controller="Customer"
+      asp-action="Edit"
+      method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label asp-for="FullName" class="form-label">
+            Full Name
+        </label>
+
+        <input asp-for="FullName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label">
+            Email
+        </label>
+
+        <input asp-for="Email" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Save Changes
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Back to List
+    </a>
+
+</form>

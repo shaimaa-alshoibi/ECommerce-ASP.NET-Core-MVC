@@ -1,0 +1,51 @@
+﻿
+@using MVC_Project.Models
+@model Customer
+
+@{
+    ViewData["Title"] = "Create Customer";
+}
+
+<h1>Create Customer</h1>
+
+<hr />
+
+<form asp-controller="Customer"
+      asp-action="Create"
+      method="post">
+
+    <div class="mb-3">
+        <label asp-for="FullName" class="form-label">Full Name</label>
+        <input asp-for="FullName" class="form-control"
+               placeholder="Enter customer name" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label">Email</label>
+        <input asp-for="Email" class="form-control"
+               placeholder="Enter email address" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="PasswordHash" class="form-label">Password</label>
+        <input asp-for="PasswordHash" type="password"
+               class="form-control"
+               placeholder="Enter password" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Phone" class="form-label">Phone</label>
+        <input asp-for="Phone" class="form-control"
+               placeholder="Enter phone number" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Create
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Back to List
+    </a>
+
+</form>
+
